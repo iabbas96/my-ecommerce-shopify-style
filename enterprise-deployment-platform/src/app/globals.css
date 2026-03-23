@@ -1,0 +1,86 @@
+@import url("https://googleapis.com");
+@import "tailwindcss";
+@config "../../tailwind.config.ts";
+
+@theme {
+  --color-page: var(--bg-primary);
+  --color-surface: var(--bg-secondary);
+  --color-sunken: var(--bg-tertiary);
+
+  --color-main: var(--text-primary);
+  --color-subtle: var(--text-secondary);
+  --color-muted: var(--text-muted);
+
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-display: "Syne", sans-serif;
+
+  --radius-shopify: 8px;
+}
+
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f6f6f7;
+  --bg-tertiary: #ebebed;
+  --text-primary: #1a1a1a;
+  --text-secondary: #616161;
+  --text-muted: #8c8c8c;
+  --border: #e3e3e3;
+  --brand: #008060;
+  --brand-hover: #005e46;
+  --ring: rgba(0, 128, 96, 0.2);
+}
+
+.dark {
+  --bg-primary: #0b0b0b;
+  --bg-secondary: #1a1a1a;
+  --bg-tertiary: #2a2a2a;
+  --text-primary: #f1f1f1;
+  --text-secondary: #b5b5b5;
+  --text-muted: #757575;
+  --border: #303030;
+  --brand: #00a37e;
+  --brand-hover: #008060;
+  --ring: rgba(54, 170, 246, 0.3);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+
+  body {
+    @apply font-sans bg-surface text-main antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display font-bold tracking-tight text-main;
+  }
+}
+
+.card-shopify {
+  @apply bg-page border-border rounded-shopify shadow-sm transition-all duration-200 hover:shadow-md;
+}
+
+@layer utilities {
+  .bg-dot-pattern {
+    background-image: radial-gradient(
+      circle at 20% 50%,
+      white 1px,
+      transparent 1px
+    );
+    background-size: 30px 30px;
+  }
+
+  .bg-glass-gradient {
+    background-image: linear-gradient(135deg, transparent 40%, white 100%);
+  }
+}
