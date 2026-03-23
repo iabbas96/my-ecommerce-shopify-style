@@ -4,7 +4,7 @@
 
 ## Task
 
-the task is to Deploy the comprehensive enterprise platform with production-grade CI/CD automation, edge computing optimization, and monitoring systems that ensure exceptional performance, security, and reliability. Build deployment pipelines that meet enterprise requirements for your chosen industry's compliance, performance, and operational excellence standards.
+The task is to Deploy the comprehensive enterprise platform with production-grade CI/CD automation, edge computing optimization, and monitoring systems that ensure exceptional performance, security, and reliability. Build deployment pipelines that meet enterprise requirements for your chosen industry's compliance, performance, and operational excellence standards.
 with the followings:
 ->CI/CD pipelines that deploy your chosen platform with zero downtime
 -> Industry-specific optimization for global performance and compliance requirements
@@ -314,11 +314,3 @@ Deployed on **Vercel** see `DEPLOYMENT-INSIGHTS.md` for full deployment guide.
 # Production URL
 
 🌐 https://enterprise-deployment-platform-three.vercel.app
-
-### The Core Team
-
-By: ABBAS IBRAHIM
-OGTL ACADEMY
-
-<span><i>Made at <a href='https://qwasar.io'>Qwasar SV -- Software Engineering School</a></i></span>
-<span><img alt='Qwasar SV -- Software Engineering School's Logo' src='https://storage.googleapis.com/qwasar-public/qwasar-logo_50x50.png' width='20px' /></span>
